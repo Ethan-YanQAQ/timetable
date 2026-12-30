@@ -1,0 +1,3 @@
+import{fg as E}from"./main-FOV77MBB.js";var r=class extends E{async canShare(){return typeof navigator>`u`||!navigator.share?{value:!1}:{value:!0}}async share(a){if(typeof navigator>`u`||!navigator.share)throw this.unavailable(`Share API not available in this browser`);return await navigator.share({title:a.title,text:a.text,url:a.url}),{}}};export{r as ShareWeb};
+//# debugId=cfc5fac8-77ab-53e5-badc-36a2d6941480
+//# sourceMappingURL=chunk-K2X_lb9X.js.map

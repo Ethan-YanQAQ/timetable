@@ -1,0 +1,3 @@
+import{fg as E}from"./main-FOV77MBB.js";var s=class extends E{constructor(){super(),this._lastWindow=null}async open(n){this._lastWindow=window.open(n.url,n.windowName||`_blank`)}async close(){return new Promise((n,l)=>{this._lastWindow!=null?(this._lastWindow.close(),this._lastWindow=null,n()):l(`No active window to close!`)})}};var i=new s;export{s as BrowserWeb};
+//# debugId=a235c800-fc50-5e35-bb93-742a9f5d6d7c
+//# sourceMappingURL=chunk-kWvwImQ5.js.map

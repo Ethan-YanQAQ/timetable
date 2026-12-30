@@ -1,3 +1,0 @@
-import{ug as E}from"./main-OFTKI5SS.js";var e=class extends E{async getSafeAreaInsets(){return{insets:{top:0,left:0,right:0,bottom:0}}}async getStatusBarHeight(){return{statusBarHeight:0}}setImmersiveNavigationBar(){throw this.unimplemented(`Method not supported on Web.`)}unsetImmersiveNavigationBar(){throw this.unimplemented(`Method not supported on Web.`)}};export{e as SafeAreaWeb};
-//# debugId=b73555d8-fe76-5fb7-b93a-872e6cebd37b
-//# sourceMappingURL=chunk-BMQ6ZMM3.js.map

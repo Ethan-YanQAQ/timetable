@@ -1,3 +1,0 @@
-import{ug as E}from"./main-OFTKI5SS.js";var r=class extends E{async canShare(){return typeof navigator>`u`||!navigator.share?{value:!1}:{value:!0}}async share(a){if(typeof navigator>`u`||!navigator.share)throw this.unavailable(`Share API not available in this browser`);return await navigator.share({title:a.title,text:a.text,url:a.url}),{}}};export{r as ShareWeb};
-//# debugId=f13253d5-0917-5301-b6b7-9e0cc24677ce
-//# sourceMappingURL=chunk-DVxIRpnP.js.map

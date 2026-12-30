@@ -1,0 +1,3 @@
+import{fg as E}from"./main-FOV77MBB.js";var e=class extends E{async getSafeAreaInsets(){return{insets:{top:0,left:0,right:0,bottom:0}}}async getStatusBarHeight(){return{statusBarHeight:0}}setImmersiveNavigationBar(){throw this.unimplemented(`Method not supported on Web.`)}unsetImmersiveNavigationBar(){throw this.unimplemented(`Method not supported on Web.`)}};export{e as SafeAreaWeb};
+//# debugId=bff5523f-010c-5a3f-bc1f-9f9c2adccf51
+//# sourceMappingURL=chunk-ekrW8IWp.js.map
