@@ -1,0 +1,3 @@
+import{Gv as qb,Li as _i,Mp as oe,Ud as Ll,nm as c,tv as _}from"./main-LAWEURZ3.js";var F=(()=>{class r{constructor(){this._dateTimeFormatService=_(Ll)}transform(t,...e){if(typeof t!=`number`&&typeof t!=`string`)return null;let c$1=typeof t==`string`&&c(t)?oe(t):new Date(t),p=this._dateTimeFormatService.monthDayLocale();return _i(c$1,p)}static{this.ɵfac=function(e){return new(e||r)}}static{this.ɵpipe=qb({name:`shortDate2`,type:r,pure:!0})}}return r})();export{F as t};
+//# debugId=a5537ed8-d0b5-5640-9aa8-889a4897cda5
+//# sourceMappingURL=chunk-CTyPOMEl.js.map

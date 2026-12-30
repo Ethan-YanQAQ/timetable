@@ -1,3 +1,0 @@
-import{Xh as c}from"./main-FOV77MBB.js";var t=()=>typeof Notification<`u`;var r=()=>t()&&Notification.permission===`granted`;var n=async()=>{if(!t())return!1;if(Notification.permission===`granted`)return!0;try{return await Notification.requestPermission()===`granted`}catch(e){return c.err(`Requesting notification permission failed`,e),!1}};export{r as n,t as r,n as t};
-//# debugId=c2c3d76e-ee1f-5aaf-b1f1-d7fc4273d8b2
-//# sourceMappingURL=chunk-BFNxputD.js.map

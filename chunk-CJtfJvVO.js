@@ -1,0 +1,3 @@
+import{fg as E}from"./main-LAWEURZ3.js";var s=class extends E{constructor(){super(),this._lastWindow=null}async open(n){this._lastWindow=window.open(n.url,n.windowName||`_blank`)}async close(){return new Promise((n,l)=>{this._lastWindow!=null?(this._lastWindow.close(),this._lastWindow=null,n()):l(`No active window to close!`)})}};var i=new s;export{s as BrowserWeb};
+//# debugId=003cd2dc-7311-5e69-8580-87f9632a39ba
+//# sourceMappingURL=chunk-CJtfJvVO.js.map

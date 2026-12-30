@@ -1,3 +1,0 @@
-import{Gv as qb}from"./main-FOV77MBB.js";var m=(t,c,s)=>{let o=Number(t)||0,r=Math.floor(Math.abs(o)/1e3),n=Math.floor(r/60),a=Math.floor(n/60),l=n%60,u=r%60,i=(o<0?`-`:``)+a+`:`+(`00`+l).slice(-2)+(c?`:`+(`00`+u).slice(-2):``);return!s&&i.trim()===`0:00`?`-`:i.trim()};var M=(()=>{class t{constructor(){this.transform=m}static{this.ɵfac=function(o){return new(o||t)}}static{this.ɵpipe=qb({name:`msToClockString`,type:t,pure:!0})}}return t})();export{m as n,M as t};
-//# debugId=ed50b5e4-3ba8-57f4-b79d-86cc7b7fcdc2
-//# sourceMappingURL=chunk-Cql81yKM.js.map
