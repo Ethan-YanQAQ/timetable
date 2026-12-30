@@ -1,0 +1,3 @@
+import{Jh as c}from"./main-OFTKI5SS.js";var t=()=>typeof Notification<`u`;var r=()=>t()&&Notification.permission===`granted`;var n=async()=>{if(!t())return!1;if(Notification.permission===`granted`)return!0;try{return await Notification.requestPermission()===`granted`}catch(e){return c.err(`Requesting notification permission failed`,e),!1}};export{r as n,t as r,n as t};
+//# debugId=78d5cf7d-d88e-5e97-a76d-f73f6c7af581
+//# sourceMappingURL=chunk-BupS5OJi.js.map

@@ -1,0 +1,3 @@
+import{Uv as qb}from"./main-OFTKI5SS.js";var m=(t,c,s)=>{let o=Number(t)||0,r=Math.floor(Math.abs(o)/1e3),n=Math.floor(r/60),a=Math.floor(n/60),l=n%60,u=r%60,i=(o<0?`-`:``)+a+`:`+(`00`+l).slice(-2)+(c?`:`+(`00`+u).slice(-2):``);return!s&&i.trim()===`0:00`?`-`:i.trim()};var M=(()=>{class t{constructor(){this.transform=m}static{this.ɵfac=function(o){return new(o||t)}}static{this.ɵpipe=qb({name:`msToClockString`,type:t,pure:!0})}}return t})();export{m as n,M as t};
+//# debugId=66fe8d61-5ab7-5b39-978e-8591446156e9
+//# sourceMappingURL=chunk-B7TTFTRZ.js.map
