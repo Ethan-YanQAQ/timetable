@@ -1,0 +1,1 @@
+import{So as v,xo as h}from"./main-TMPYIFFY.js";export{h as download};

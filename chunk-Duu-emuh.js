@@ -1,0 +1,3 @@
+import{ug as E}from"./main-TMPYIFFY.js";var s=class extends E{constructor(){super(),this._lastWindow=null}async open(n){this._lastWindow=window.open(n.url,n.windowName||`_blank`)}async close(){return new Promise((n,l)=>{this._lastWindow!=null?(this._lastWindow.close(),this._lastWindow=null,n()):l(`No active window to close!`)})}};var i=new s;export{s as BrowserWeb};
+//# debugId=94330646-f00b-5b1b-87a2-f5dcd9d8ce53
+//# sourceMappingURL=chunk-Duu-emuh.js.map
