@@ -1,3 +1,0 @@
-import{t as S}from"./chunk-Bz3lHT6w.js";import"./chunk-C9P09P97.js";import{Tm as p,Vo as t,_i as l,ct as A,lt as E,n as y}from"./main-TMPYIFFY.js";var u=P=>{let c={logger:t,platformInfo:E,webFetch:A,nativeHttp:l,credentialStore:new y(p.Nextcloud)};return new S(c,P)};export{S as NextcloudProvider,u as createNextcloudProvider};
-//# debugId=6a4c8d15-f623-535c-958e-89d12c7fbebf
-//# sourceMappingURL=chunk-Bet0mK7r.js.map

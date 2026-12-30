@@ -1,0 +1,1 @@
+import{t as ap}from"./chunk-DFDSLL5B.js";import"./chunk-BJNOTtYc.js";import"./chunk-CGlKPhBk.js";import"./chunk-DwGpikB2.js";import"./chunk-DBaPR_Ex.js";import"./chunk-Czoij5st.js";import"./chunk-DEFNrjJj.js";import"./chunk-DqZnztRk.js";import"./main-BSNW2NQQ.js";export{ap as TaskDetailPanelComponent};

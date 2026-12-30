@@ -1,0 +1,3 @@
+import{ug as E}from"./main-BSNW2NQQ.js";var s=class extends E{constructor(){super(),this._lastWindow=null}async open(n){this._lastWindow=window.open(n.url,n.windowName||`_blank`)}async close(){return new Promise((n,l)=>{this._lastWindow!=null?(this._lastWindow.close(),this._lastWindow=null,n()):l(`No active window to close!`)})}};var i=new s;export{s as BrowserWeb};
+//# debugId=1100ee7f-c926-5841-91bb-9c4b279e5b5a
+//# sourceMappingURL=chunk-B5spjygX.js.map

@@ -1,3 +1,0 @@
-import{$_ as _,Li as _i,Ud as Ll,Uv as qb,jp as oe,tm as c}from"./main-TMPYIFFY.js";var F=(()=>{class r{constructor(){this._dateTimeFormatService=_(Ll)}transform(t,...e){if(typeof t!=`number`&&typeof t!=`string`)return null;let c$1=typeof t==`string`&&c(t)?oe(t):new Date(t),p=this._dateTimeFormatService.monthDayLocale();return _i(c$1,p)}static{this.ɵfac=function(e){return new(e||r)}}static{this.ɵpipe=qb({name:`shortDate2`,type:r,pure:!0})}}return r})();export{F as t};
-//# debugId=ab36768c-38df-5f8f-806d-c44e34afd131
-//# sourceMappingURL=chunk-6jPKn508.js.map

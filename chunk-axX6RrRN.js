@@ -1,3 +1,0 @@
-import{ug as E}from"./main-TMPYIFFY.js";var e=class extends E{async getSafeAreaInsets(){return{insets:{top:0,left:0,right:0,bottom:0}}}async getStatusBarHeight(){return{statusBarHeight:0}}setImmersiveNavigationBar(){throw this.unimplemented(`Method not supported on Web.`)}unsetImmersiveNavigationBar(){throw this.unimplemented(`Method not supported on Web.`)}};export{e as SafeAreaWeb};
-//# debugId=93b887e7-4914-5a36-9082-47aebde5bf00
-//# sourceMappingURL=chunk-axX6RrRN.js.map

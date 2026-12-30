@@ -1,0 +1,3 @@
+import{ug as E}from"./main-BSNW2NQQ.js";var e=class extends E{async getSafeAreaInsets(){return{insets:{top:0,left:0,right:0,bottom:0}}}async getStatusBarHeight(){return{statusBarHeight:0}}setImmersiveNavigationBar(){throw this.unimplemented(`Method not supported on Web.`)}unsetImmersiveNavigationBar(){throw this.unimplemented(`Method not supported on Web.`)}};export{e as SafeAreaWeb};
+//# debugId=30f56e9e-0614-53a6-af70-f9931b5fa4c7
+//# sourceMappingURL=chunk-DEXNerg0.js.map
