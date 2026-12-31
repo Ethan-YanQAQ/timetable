@@ -1,0 +1,3 @@
+import{pg as E}from"./main-FNZR5Z75.js";var s=class extends E{constructor(){super(),this._lastWindow=null}async open(n){this._lastWindow=window.open(n.url,n.windowName||`_blank`)}async close(){return new Promise((n,l)=>{this._lastWindow!=null?(this._lastWindow.close(),this._lastWindow=null,n()):l(`No active window to close!`)})}};var i=new s;export{s as BrowserWeb};
+//# debugId=f302a1b4-0929-585b-9c5a-ec875d34013b
+//# sourceMappingURL=chunk-BoxHxMd-.js.map

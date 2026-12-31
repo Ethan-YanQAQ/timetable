@@ -1,0 +1,3 @@
+import{Kv as qb,Li as _i,Np as oe,Ud as Ll,nv as _,rm as c}from"./main-FNZR5Z75.js";var F=(()=>{class r{constructor(){this._dateTimeFormatService=_(Ll)}transform(t,...e){if(typeof t!=`number`&&typeof t!=`string`)return null;let c$1=typeof t==`string`&&c(t)?oe(t):new Date(t),p=this._dateTimeFormatService.monthDayLocale();return _i(c$1,p)}static{this.ɵfac=function(e){return new(e||r)}}static{this.ɵpipe=qb({name:`shortDate2`,type:r,pure:!0})}}return r})();export{F as t};
+//# debugId=2512d807-36ba-572f-b3b5-c1e0fa23f0a8
+//# sourceMappingURL=chunk-D-b9N46x.js.map

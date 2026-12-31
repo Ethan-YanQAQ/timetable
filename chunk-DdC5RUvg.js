@@ -1,0 +1,1 @@
+import{t as Tn}from"./chunk-BfeeGU5Z.js";import"./main-FNZR5Z75.js";export{Tn as NotesComponent};

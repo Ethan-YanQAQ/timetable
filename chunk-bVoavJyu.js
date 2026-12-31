@@ -1,0 +1,3 @@
+import{Zh as c}from"./main-FNZR5Z75.js";var t=()=>typeof Notification<`u`;var r=()=>t()&&Notification.permission===`granted`;var n=async()=>{if(!t())return!1;if(Notification.permission===`granted`)return!0;try{return await Notification.requestPermission()===`granted`}catch(e){return c.err(`Requesting notification permission failed`,e),!1}};export{r as n,t as r,n as t};
+//# debugId=12eedc27-6297-5a0d-aa91-096485b9f543
+//# sourceMappingURL=chunk-bVoavJyu.js.map

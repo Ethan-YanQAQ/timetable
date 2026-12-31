@@ -1,3 +1,0 @@
-import{Kv as qb,Li as _i,Np as oe,Ud as Ll,nv as _,rm as c}from"./main-67HLPG5T.js";var F=(()=>{class r{constructor(){this._dateTimeFormatService=_(Ll)}transform(t,...e){if(typeof t!=`number`&&typeof t!=`string`)return null;let c$1=typeof t==`string`&&c(t)?oe(t):new Date(t),p=this._dateTimeFormatService.monthDayLocale();return _i(c$1,p)}static{this.ɵfac=function(e){return new(e||r)}}static{this.ɵpipe=qb({name:`shortDate2`,type:r,pure:!0})}}return r})();export{F as t};
-//# debugId=dfba86ed-fd1d-5005-848e-c59114ea79f9
-//# sourceMappingURL=chunk-BgX7FOt-.js.map
