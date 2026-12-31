@@ -1,1 +1,0 @@
-import{t as pp}from"./chunk-CwlK0nWv.js";import"./chunk-B_HjDCu9.js";import"./chunk-DJMtEj78.js";import"./chunk-CHMg9TnP.js";import"./chunk-DUx-Zzul.js";import"./chunk-BjpObwrj.js";import"./chunk-Mo9D3-3A.js";import"./chunk-DYEloOri.js";import"./main-LAWEURZ3.js";export{pp as TaskDetailPanelComponent};

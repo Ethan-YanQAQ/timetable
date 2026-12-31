@@ -1,0 +1,3 @@
+import{t as S}from"./chunk-BeftqgMx.js";import"./chunk-BphJtJ3X.js";import{Dm as p,Vo as t,_i as l,ct as A,lt as E,n as y}from"./main-67HLPG5T.js";var u=P=>{let c={logger:t,platformInfo:E,webFetch:A,nativeHttp:l,credentialStore:new y(p.Nextcloud)};return new S(c,P)};export{S as NextcloudProvider,u as createNextcloudProvider};
+//# debugId=c41a7847-5409-5407-9069-e70426c999fb
+//# sourceMappingURL=chunk-DQTTOQnU.js.map

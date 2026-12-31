@@ -1,3 +1,0 @@
-import{Xh as c}from"./main-LAWEURZ3.js";var t=()=>typeof Notification<`u`;var r=()=>t()&&Notification.permission===`granted`;var n=async()=>{if(!t())return!1;if(Notification.permission===`granted`)return!0;try{return await Notification.requestPermission()===`granted`}catch(e){return c.err(`Requesting notification permission failed`,e),!1}};export{r as n,t as r,n as t};
-//# debugId=e7bcbf43-646c-55da-b70a-25939f6cffc7
-//# sourceMappingURL=chunk-CrYNFtt-.js.map

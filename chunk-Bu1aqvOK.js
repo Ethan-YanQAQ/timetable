@@ -1,0 +1,3 @@
+import{pg as E}from"./main-67HLPG5T.js";var r=class extends E{async canShare(){return typeof navigator>`u`||!navigator.share?{value:!1}:{value:!0}}async share(a){if(typeof navigator>`u`||!navigator.share)throw this.unavailable(`Share API not available in this browser`);return await navigator.share({title:a.title,text:a.text,url:a.url}),{}}};export{r as ShareWeb};
+//# debugId=7202d41b-d83c-5b6f-ba50-841f3722f353
+//# sourceMappingURL=chunk-Bu1aqvOK.js.map
